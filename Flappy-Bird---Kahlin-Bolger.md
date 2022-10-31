@@ -3,6 +3,14 @@ What is the game? - Flappy Bird
 How do you win/lose?  You have to get as far as you can without coming in contact with the pipes. You lose when you hit a pipe. You can't technically win the game, the aim is to beat your previous high score that you have gained. 
 
 Variables
+- Difficulty
+- userName
+
+Functions
+- play
+- move
+- apply_gravity
+- create_pipe 
 
 
 
