@@ -12,14 +12,14 @@ Variables
 - game_state 
 
 Object
--enemy
+- enemy
 
 Enemy Variables
 - enemyXpos, enemyYpos,
 - enemySize, enemyXspeed, enemyYspeed
 
 Events
--keyUp (runs keypressed function)
+- keyUp (runs keypressed function)
 
 Functions
 - play
