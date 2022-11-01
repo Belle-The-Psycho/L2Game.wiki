@@ -5,10 +5,25 @@ How do you win/lose?  You have to get as far as you can without coming in contac
 Variables
 - Difficulty
 - userName
+- Array
+- playerXpos, playerYpos
+- playerSize, playerXspeed, playerYspeed
+- Enemies (hold multiple objects for enemy info)
+- game_state 
+
+Object
+-enemy
+
+Enemy Variables
+- enemyXpos, enemyYpos,
+- enemySize, enemyXspeed, enemyYspeed
+
+Events
+-keyUp (runs keypressed function)
 
 Functions
 - play
-- move
+- playerMove //if keypressed == true (eg keyUp) then change playerYpos
 - apply_gravity
 - create_pipe 
 
